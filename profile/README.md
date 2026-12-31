@@ -18,6 +18,18 @@ Propojujeme kartotéku, dokumentaci a vykazování péče, aby lékař nemusel s
 
 Pro výměnu zdravotních dat používáme **HL7 FHIR**, pro klinické pojmy **SNOMED CT** a pro laboratorní vyšetření **LOINC**.
 
+<p align="center">
+  <a href="https://hl7.org/fhir/"><img src="https://hl7.org/fhir/assets/images/fhir-logo-www.png" alt="HL7 FHIR" title="HL7 FHIR" height="32" align="middle"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.medplum.com/"><img src="https://www.medplum.com/img/logo.svg" alt="Medplum" title="Medplum" height="40" align="middle"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.python.org/"><img src="https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/files/python-logo-only.svg" alt="Python" title="Python" height="42" align="middle"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://modelcontextprotocol.io/"><img src="https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/favicon.svg" alt="Model Context Protocol" title="Model Context Protocol" height="34" align="middle"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://claude.com/"><img src="https://claude.com/icon.svg" alt="Claude" title="Claude" height="38" align="middle"></a>
+</p>
+
 ## Naše nástroje na GitHubu
 
 | Repozitář | Co v něm najdete |
