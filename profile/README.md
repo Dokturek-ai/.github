@@ -16,17 +16,14 @@
 
 Propojujeme kartotéku, dokumentaci a vykazování péče, aby lékař nemusel stejné údaje zadávat několikrát. Ze zápisu o návštěvě Doktůrek [navrhne kódy diagnóz a výkony pro pojišťovnu](https://dokturek.ai/kodovani-diagnoz-mkn-10). Lékař návrh zkontroluje, upraví a schválí.
 
-Pro výměnu zdravotních dat používáme **HL7 FHIR**, pro klinické pojmy **SNOMED CT** a pro laboratorní vyšetření **LOINC**.
+### Standardy a metodiky
 
-### Veřejné zdroje pro vývojáře
+Při vývoji se řídíme [standardy elektronického zdravotnictví Ministerstva zdravotnictví ČR](https://ncez.mzcr.cz/cs/standardy-elektronickeho-zdravotnictvi-popis). Pro kódování diagnóz používáme [českou verzi MKN-10 od ÚZIS ČR](https://mkn10.uzis.cz/). U elektronických receptů postupujeme podle [technické dokumentace SÚKL](https://epreskripce.gov.cz/homepage/dodavatel/).
 
-<img src="https://raw.githubusercontent.com/Dokturek-ai/.github/main/profile/zdroje.svg" alt="Ministerstvo zdravotnictví ČR, ÚZIS ČR, SÚKL a HL7 FHIR" width="100%">
+Pro výměnu zdravotních dat používáme [HL7 FHIR](https://hl7.org/fhir/), pro klinické pojmy SNOMED CT a pro laboratorní vyšetření LOINC.
 
 <p align="center">
-  <a href="https://ncez.mzcr.cz/cs/standardy-elektronickeho-zdravotnictvi-popis">Standardy MZ ČR</a> &nbsp;·&nbsp;
-  <a href="https://mkn10.uzis.cz/">MKN-10 od ÚZIS</a> &nbsp;·&nbsp;
-  <a href="https://epreskripce.gov.cz/homepage/dodavatel/">eRecept pro dodavatele (SÚKL)</a> &nbsp;·&nbsp;
-  <a href="https://hl7.org/fhir/">Specifikace HL7 FHIR</a>
+  <img src="https://raw.githubusercontent.com/Dokturek-ai/.github/main/profile/zdroje.svg" alt="MZ ČR, ÚZIS ČR, SÚKL a HL7 FHIR" width="420">
 </p>
 
 ## Naše nástroje na GitHubu
