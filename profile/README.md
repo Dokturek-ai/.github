@@ -1,23 +1,28 @@
-# Doktůrek
+<a href="https://dokturek.ai/"><img src="https://raw.githubusercontent.com/Dokturek-ai/.github/main/profile/dokturek.svg" alt="Doktůrek" width="100%"></a>
 
-**Víc času na pacienty, míň na papíry.**
+<p align="center">
+  <strong>Víc času na pacienty, míň na papíry.</strong><br>
+  Vyvíjíme ambulantní informační systém pro české praktické lékaře.
+</p>
 
-Vyvíjíme ambulantní informační systém pro české praktické lékaře. V jednom prostředí propojujeme kalendář ordinace, kartotéku, zdravotnickou dokumentaci, žádanky a recepty.
+<p align="center">
+  <a href="https://dokturek.ai/jak-to-funguje">Jak Doktůrek funguje</a> &nbsp;·&nbsp;
+  <a href="https://dokturek.ai/prevod-dat-a-propojeni-ordinace">Integrace a HL7 FHIR</a> &nbsp;·&nbsp;
+  <a href="https://dokturek.ai/blog">Blog</a> &nbsp;·&nbsp;
+  <a href="https://dokturek.ai/tym">Náš tým</a>
+</p>
 
-### Od zápisu k výkazu
+## Co vyvíjíme
 
-Když lékař zapíše průběh návštěvy do dokumentace, Doktůrek z něj navrhne kódy diagnóz podle MKN-10 a výkony pro pojišťovnu. Lékař návrh zkontroluje, podle potřeby upraví a schválí.
+Propojujeme kartotéku, dokumentaci a vykazování péče, aby lékař nemusel stejné údaje zadávat několikrát. Ze zápisu o návštěvě Doktůrek [navrhne kódy diagnóz a výkony pro pojišťovnu](https://dokturek.ai/kodovani-diagnoz-mkn-10). Lékař návrh zkontroluje, upraví a schválí.
 
-[Jak funguje kódování a vykazování →](https://dokturek.ai/kodovani-diagnoz-mkn-10)
+Pro výměnu zdravotních dat používáme **HL7 FHIR**, pro klinické pojmy **SNOMED CT** a pro laboratorní vyšetření **LOINC**.
 
-### Jak propojujeme ordinaci
+## Naše nástroje na GitHubu
 
-Zdravotní data ukládáme ve standardu **HL7 FHIR**. Pro zápis klinických pojmů používáme SNOMED CT a pro označení laboratorních vyšetření LOINC. Díky společným kódům mohou různé systémy rozpoznat stejné vyšetření, i když ho každá laboratoř pojmenuje jinak.
+| Repozitář | Co v něm najdete |
+| :--- | :--- |
+| [**knowledge-work-plugins**](https://github.com/Dokturek-ai/knowledge-work-plugins) | Pluginy pro Claude, se kterými náš tým pracuje na produktu, designu, marketingu a zákaznické podpoře. |
+| [**developer-toolkit**](https://github.com/Dokturek-ai/developer-toolkit) | MCP servery, konfigurace agentů a skripty pro vývojáře pracující s Medplum, Claude Code a Codexem. |
 
-[Převod dat a propojení ordinace →](https://dokturek.ai/prevod-dat-a-propojeni-ordinace)
-
----
-
-[Doktůrek.ai](https://dokturek.ai/) · [Blog](https://dokturek.ai/blog) · [Repozitáře](https://github.com/orgs/Dokturek-ai/repositories)
-
-Při hlášení chyb na GitHubu používejte jen smyšlené údaje. Nepřikládejte snímky obrazovky ani soubory s údaji skutečných pacientů.
+Některé vývojářské nástroje mohou měnit data. Před použitím si přečtěte `README.md` a `RISK.md` konkrétního nástroje a vyzkoušejte ho lokálně na smyšlených datech. Údaje pacientů na GitHub nepatří.
